@@ -1,18 +1,17 @@
 {
   "name": "Zart Compressor",
-  "short_name": "Compressor",
-  "description": "Comprima vídeos grátis no seu PC, sem enviar nada pra servidor.",
+  "short_name": "Zart Compressor",
+  "description": "Comprima vídeos grátis no seu PC, sem enviar nada para servidor. Um projeto do grupo Zart.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0a2540",
-  "theme_color": "#0a2540",
+  "background_color": "#0b1440",
+  "theme_color": "#0b1440",
   "lang": "pt-BR",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "assets/img/zart-icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/zart-icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/img/zart-icone-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "file_handlers": [
     {

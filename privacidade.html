@@ -3,49 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacidade e termos — Zart Compressor</title>
-<meta name="theme-color" content="#0a2540">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:#0a2540;color:#fff;font:17px/1.65 "Hanken Grotesk",system-ui,sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 20px 60px}
-h1{font-weight:300;font-size:clamp(32px,5vw,46px);line-height:1.05;margin:0 0 8px}
-h2{font-size:21px;margin:34px 0 8px;color:#8fd3ff}
-p,li{color:#d6e3f1}
-a{color:#8fd3ff}
-.small{font-size:14px;color:#b9cde3}
-</style>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Política de Privacidade — Zart Compressor</title>
+<meta name="description" content="Como o Zart Compressor trata dados pessoais, de acordo com a LGPD.">
+<meta name="theme-color" content="#0b1440">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/css/legal.css">
 </head>
 <body>
-<main>
-  <p><a href="./">← Voltar pro Zart Compressor</a></p>
-  <h1>Privacidade e termos de uso</h1>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header><a class="marca" href="./" aria-label="Zart Compressor, página inicial"><img src="assets/img/zart-logo.png" alt="Zart" width="95" height="46"><span>Compressor</span></a></header>
+<main id="conteudo" tabindex="-1">
+  <p><a href="./">← Voltar para o compressor</a></p>
+  <h1>Política de Privacidade</h1>
   <p class="small">Última atualização: 19 de dezembro de 2026</p>
 
-  <h2>Quem é o responsável</h2>
-  <p>O Zart Compressor é mantido pelo Grupo Zart. Contato: projetozart@gmail.com</p>
+  <h2>1. Quem é o controlador</h2>
+  <p>O Zart Compressor é mantido pelo Grupo Zart (responsável: wasmorf). Para qualquer assunto sobre privacidade e dados pessoais, inclusive como encarregado (art. 41 da LGPD), o contato é <b>projetozart@gmail.com</b>.</p>
 
-  <h2>Seus vídeos não saem do seu aparelho</h2>
-  <p>A compressão acontece inteira dentro do seu navegador, no seu computador ou celular. Os vídeos que você escolhe não são enviados, armazenados nem vistos pelo Grupo Zart ou por qualquer outra pessoa.</p>
+  <h2>2. Resumo</h2>
+  <p>Os vídeos que você escolhe <b>não são enviados</b> para nenhum servidor. A compressão roda inteira no seu navegador. Não temos cadastro, login, formulários, anúncios, analytics nem pixels de rastreamento.</p>
 
-  <h2>Que dados são usados</h2>
+  <h2>3. Quais dados são tratados, para quê e com qual base legal</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Dado</th><th>Para quê</th><th>Base legal (LGPD)</th><th>Onde fica e por quanto tempo</th></tr></thead>
+    <tbody>
+      <tr><td>Vídeos que você escolhe</td><td>Comprimir o vídeo a seu pedido</td><td>Não há tratamento pelo Grupo Zart: o arquivo fica só no seu aparelho</td><td>Na memória da página, até você fechar ou recarregar a aba</td></tr>
+      <tr><td>Sua escolha no aviso de cookies</td><td>Lembrar se você aceitou ou recusou</td><td>Legítimo interesse (art. 7º, IX), necessário para respeitar sua escolha</td><td>No seu navegador, até você limpar os dados do site</td></tr>
+      <tr><td>Ajustes de compressão (qualidade, resolução etc.)</td><td>Não precisar escolher de novo</td><td>Consentimento (art. 7º, I), só se você clicar em "Aceitar"</td><td>No seu navegador, até você recusar no aviso ou limpar os dados do site</td></tr>
+      <tr><td>Cópia do site e do motor de compressão</td><td>Abrir rápido e funcionar offline / como app</td><td>Legítimo interesse (art. 7º, IX), necessário ao funcionamento</td><td>No seu navegador; é atualizada a cada versão do site</td></tr>
+      <tr><td>Dados técnicos de acesso (endereço IP, navegador, data e hora)</td><td>Entregar as páginas e arquivos do site</td><td>Legítimo interesse (art. 7º, IX)</td><td>Registrados pelos provedores abaixo, conforme as políticas deles. O Grupo Zart não tem acesso a esses registros.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>4. Com quem os dados são compartilhados</h2>
   <ul>
-    <li><b>Ajustes:</b> as opções que você escolheu (qualidade, resolução etc.) ficam salvas só no seu navegador, pra não precisar escolher de novo. Você apaga limpando os dados do site no navegador.</li>
-    <li><b>Arquivos do site:</b> o navegador guarda uma cópia do site e do motor de compressão pra abrir mais rápido e funcionar offline.</li>
-    <li><b>Serviços de terceiros:</b> o motor de compressão (ffmpeg) é baixado do jsDelivr e as fontes do Google Fonts. Esses serviços recebem dados técnicos normais de qualquer acesso a site, como o seu endereço IP, conforme as políticas deles. O site é hospedado no GitHub Pages.</li>
+    <li><b>GitHub Pages</b> (GitHub, Inc.), que hospeda o site.</li>
+    <li><b>jsDelivr</b>, usado só como reserva para baixar o motor de compressão se a cópia do próprio site falhar.</li>
   </ul>
-  <p>Não usamos cadastro, login, anúncios nem ferramentas de rastreamento. Em respeito à LGPD (Lei nº 13.709/2018), você pode tirar dúvidas ou fazer pedidos sobre seus dados pelo e-mail acima.</p>
+  <p>Esses serviços podem ficar fora do Brasil, o que caracteriza transferência internacional de dados (art. 33 da LGPD) limitada aos dados técnicos de acesso. Não vendemos nem repassamos dados a mais ninguém.</p>
 
-  <h2>Termos de uso</h2>
-  <ul>
-    <li>O serviço é gratuito e oferecido como está, sem garantia de que funcione em todo navegador ou com todo formato de vídeo.</li>
-    <li>Sempre guarde o vídeo original: a compressão cria um arquivo novo e pode reduzir a qualidade.</li>
-    <li>Você é responsável pelos vídeos que comprime e por ter o direito de usá-los.</li>
-    <li>O ffmpeg é um software livre sob licença LGPL/GPL, usado através do projeto ffmpeg.wasm.</li>
-  </ul>
+  <h2>5. Cookies</h2>
+  <p>O site não grava cookies. Usa o armazenamento local do navegador (localStorage e cache) para os itens da tabela acima. Você pode mudar sua escolha quando quiser pelo link <b>Preferências de cookies</b> no rodapé; ao recusar, os ajustes salvos são apagados.</p>
+
+  <h2>6. Seus direitos</h2>
+  <p>Pela LGPD (art. 18) você pode pedir: confirmação de que tratamos seus dados, acesso, correção, anonimização ou eliminação, portabilidade, informação sobre compartilhamento, e revogar o consentimento. Como os dados ficam no seu próprio navegador, você mesmo pode apagá-los a qualquer momento limpando os dados do site nas configurações do navegador ou recusando no aviso de cookies. Para qualquer pedido ou dúvida, escreva para <b>projetozart@gmail.com</b>; respondemos em até 15 dias. Você também pode reclamar à ANPD (Autoridade Nacional de Proteção de Dados).</p>
+
+  <h2>7. Segurança</h2>
+  <p>O site funciona só por HTTPS, confere o hash dos arquivos do motor de compressão antes de usá-los e bloqueia scripts de outras origens. Nenhum vídeo sai do seu aparelho.</p>
+
+  <h2>8. Crianças e adolescentes</h2>
+  <p>O site não pede nem coleta dados de ninguém, inclusive de menores de idade.</p>
+
+  <h2>9. Mudanças nesta política</h2>
+  <p>Se esta política mudar, a data no topo é atualizada. Mudanças importantes serão avisadas na página principal.</p>
 </main>
+<footer><div class="in">
+  <p>Um projeto do grupo Zart.</p>
+  <p>Responsável: wasmorf · Grupo Zart · projetozart@gmail.com</p>
+  <nav aria-label="Páginas legais"><ul>
+    <li><a href="privacidade.html">Privacidade</a></li>
+    <li><a href="termos.html">Termos de uso</a></li>
+    <li><a href="reembolso.html">Reembolso</a></li>
+    <li><button type="button" class="lk" data-cookies>Preferências de cookies</button></li>
+  </ul></nav>
+</div></footer>
+<script src="assets/js/consent.js"></script>
 </body>
 </html>
